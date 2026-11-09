@@ -29,7 +29,7 @@ export const siteConfig = {
   // The left/right arrows appear when there is more than one.
   profileImages: [snowImage, climbingImage, tahoeImage, challengerImage],
   name: "Eddie Huang",
-  title: "Applied Data Science @ UChicago\nCG @ UPenn\nQD Engineer @ InterSystems",
+  title: "Applied Data Science @ UChicago\nComputer Graphics @ UPenn\nQD Engineer @ InterSystems",
   description: "Portfolio website of Eddie Huang",
   accentColor: "#a8791a",
   social: {
