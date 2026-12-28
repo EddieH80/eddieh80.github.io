@@ -69,7 +69,7 @@ export const siteConfig = {
         "Decision engine for the game Teamfight Tactics (TFT) to help players with real-time strategy based on their current game state.",
       github: "https://github.com/EddieH80/dao-tft",
       demo: "https://dao-tft.vercel.app/",
-      skills: ["TypeScript", "React", "Next.js", "Optimization", "Data Pipeline", "CI/CD"],
+      skills: ["Python", "PyTorch", "Hugging Face", "TypeScript", "WebGPU", "React", "Next.js", "Optimization", "Data Pipeline", "CI/CD"],
       tags: ["Web Development", "Data Science"],
       image: daoTFTImage,
     },
@@ -122,13 +122,14 @@ export const siteConfig = {
       image: pathTracerImage,
     },
     {
-      name: "YouTube Video Data Analysis",
-      description: "Analysis of a 2021 YouTube video dataset to determine what features made videos trend. " + 
-      "Completed in a team of two.",
-      demo: "https://colab.research.google.com/drive/13VedlC1Lxt6D0H9HMBCcMIhrlP0AJqyY",
-      skills: ["Python", "PyTorch", "scikit-learn", "CNN", "PCA", "Regularized Regression"],
-      tags: ["Data Science"],
-      image: youtubeAnalysisImage,
+      name: "TFT Rolldown Trainer",
+      description:
+        "Web-based practice tool environment for the game Teamfight Tactics (TFT) to help players exercise the rolldown mechanic.",
+      github: "https://github.com/EddieH80/tft-rolldown-app",
+      demo: "https://eddieh80.github.io/tft-rolldown-app/",
+      skills: ["JavaScript", "HTML/CSS", "Probability Simulation", "Product Requirements"],
+      tags: ["Web Development"],
+      image: rolldownTrainerImage,
     },
     {
       name: "Procedural Tibetan Monastery Generator",
@@ -140,14 +141,13 @@ export const siteConfig = {
       image: tibetanMonasteryImage,
     },
     {
-      name: "TFT Rolldown Trainer",
-      description:
-        "Web-based practice tool environment for the game Teamfight Tactics (TFT) to help players exercise the rolldown mechanic.",
-      github: "https://github.com/EddieH80/tft-rolldown-app",
-      demo: "https://eddieh80.github.io/tft-rolldown-app/",
-      skills: ["JavaScript", "HTML/CSS", "Probability Simulation", "Product Requirements"],
-      tags: ["Web Development"],
-      image: rolldownTrainerImage,
+      name: "YouTube Video Data Analysis",
+      description: "Analysis of a 2021 YouTube video dataset to determine what features made videos trend. " + 
+      "Completed in a team of two.",
+      demo: "https://colab.research.google.com/drive/13VedlC1Lxt6D0H9HMBCcMIhrlP0AJqyY",
+      skills: ["Python", "PyTorch", "scikit-learn", "CNN", "PCA", "Regularized Regression"],
+      tags: ["Data Science"],
+      image: youtubeAnalysisImage,
     },
   ],
   experience: [
@@ -156,11 +156,11 @@ export const siteConfig = {
       title: "Quality Development Engineer",
       dateRange: "Jul 2022 - Feb 2025",
       bullets: [
-        "Validated the MVP release of Bulk FHIR data export from end to end, including asynchronous data transfer, OAuth2 authorization workflows, and REST API endpoints to ensure secure exchange of large clinical data",
-        "Built automated testing pipelines with Python scripts, relational databases, and analytical email reports to increase sprint cycle efficiency by 20%",
-        "Conducted HL7 FHIR conformance testing using Inferno and Touchstone tools to the platform's ONC (g)(10) certification for standardized patient data access",
-        "Developed upgrade tests for systems migrating from legacy storage to new data models to ensure data integrity",
-        "Documented and maintained 10+ Confluence pages about internal testing frameworks to improve cross-team communication and reduce new-hire onboarding time"
+        "Built and optimized automated testing pipelines with Python scripts, relational databases, and analytical email reports, cutting regression testing time by 25% and increasing coverage with over 100 test suites",
+        "Created data integrity tests that ran concurrent database updates during live migrations of over 10,000 synthetic healthcare records to new data models, catching 2 release-blocking bugs",
+        "Analyzed archived test results and build data to separate flaky tests from real regressions and trace failures to root causes, saving development teams 5 hours of debugging each week",
+        "Validated the first release of Bulk FHIR export, an interoperability feature for moving large volumes of patient data between healthcare systems, including async transfers, OAuth2, and REST endpoints",
+        "Maintained 10+ Confluence pages on internal testing frameworks, improving cross-team communication and reducing new-hire onboarding time"
       ],
       image: interSystemsImage,
       imageBackground: "#f8f8f8",
