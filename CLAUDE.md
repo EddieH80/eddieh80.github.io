@@ -62,6 +62,6 @@ The `src/config.ts` exports a `siteConfig` object with these sections:
 - aboutMe: string
 - skills: string[]
 - maxProjectsShown: number of projects shown before the "Show more" toggle (falls back to 5 if unset; set to 4 to fill the 2×2 grid)
-- projects: array of {name, description, link, skills, tags?, image?} (tags drive the filter buttons)
+- projects: array of {name, description, github?, demo?, skills, tags?, image?} (`github` and `demo` are URLs that each render a button on the card; tags drive the filter buttons)
 - experience: array of {company, title, dateRange, bullets, image?, imageBackground?, logo?} (`imageBackground` is a CSS color filling the card around the uncropped image; without it a blurred copy of the image is used)
 - education: array of {school, degree, startDate, endDate, expected?, achievements, image?, imageBackground?, logo?} (`dateRange` still works as a fallback)

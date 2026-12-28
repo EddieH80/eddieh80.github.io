@@ -3,6 +3,8 @@ import snowImage from "./assets/snow.jpg";
 import climbingImage from "./assets/climbing.jpg";
 import tahoeImage from "./assets/tahoe.jpg";
 import challengerImage from "./assets/challenger.png";
+import vegasMonorailImage from "./assets/vegas-monorail.jpg";
+import tftTournamentImage from "./assets/tft-tournament.jpg";
 
 // Projects
 import pathTracerImage from "./assets/path-tracer.png";
@@ -13,6 +15,8 @@ import fabricClusteringImage from "./assets/fabric-composition-clustering.png";
 import miniMinecraftImage from "./assets/mini-minecraft.png";
 import youtubeAnalysisImage from "./assets/youtube-analysis.png";
 import rolldownTrainerImage from "./assets/rolldown-trainer.png";
+import pitWallImage from "./assets/pit-wall.png";
+import lolAccountIntegrityImage from "./assets/lol-account-integrity.png";
 
 // Work
 import interSystemsImage from "./assets/intersystems.svg";
@@ -27,7 +31,7 @@ import uPennImage from "./assets/upenn.png";
 export const siteConfig = {
   // Add more photos to src/assets, import them above, and list them here.
   // The left/right arrows appear when there is more than one.
-  profileImages: [snowImage, climbingImage, tahoeImage, challengerImage],
+  profileImages: [vegasMonorailImage, climbingImage, tahoeImage, tftTournamentImage, snowImage, challengerImage],
   name: "Eddie Huang",
   title: "Applied Data Science @ UChicago\nComputer Graphics @ UPenn\nQD Engineer @ InterSystems",
   description: "Portfolio website of Eddie Huang",
@@ -43,15 +47,47 @@ export const siteConfig = {
     "Thanks for stopping by!\n\nI’m a graduate student in the University of Chicago’s Master’s in Applied Data Science program, where I focus on turning real-world data into tools that help people make better decisions. " + 
     "I have a background in computer graphics from my undergraduate degree at the University of Pennsylvania, as well as experience working with electronic health record (EHR) data and healthcare interoperability software from my past role at InterSystems.\n\n" +
     "Outside of school and work, I have interests in bouldering, fashion, beatboxing, running, and competitive e-sports. Feel free to connect through the links above!",
-  skills: ["Python", "SQL", "C++", "TypeScript", "JavaScript", "Claude Code", "PyTorch", "scikit-learn", "pandas", "React", "OpenGL/WebGL", "GLSL", "Houdini", "AWS", "Docker", "CI/CD", "Git", "Perforce"],
+  skills: ["Python", "SQL", "C++", "TypeScript", "JavaScript", "Java", "Claude Code", "PyTorch", "scikit-learn", "LightGBM", "Hugging Face", "LoRA", "pandas", "NumPy", "matplotlib", "React", "FastAPI", "Streamlit", "OpenGL/WebGL", "GLSL", "Houdini", "AWS", "Docker", "CI/CD", "Linux", "Git", "Perforce"],
   // Number of projects shown before the "Show more" button
   maxProjectsShown: 4,
+  // Each project can have a github and/or demo link; a button is shown for each one set
   projects: [
+    {
+      name: "Pit Wall: F1 Race Strategy Dashboard",
+      description:
+        "Formula 1 dashboard on an AWS data pipeline with podium predictions, pit-stop plans, and race replays. " +
+        "Completed in a team of four.",
+      github: "https://github.com/jinwoo1015/f1-pit-wall",
+      demo: "https://jinwoo1015.github.io/f1-pit-wall/",
+      skills: ["Python", "AWS", "MySQL", "LightGBM", "Data Pipeline", "FastAPI", "React"],
+      tags: ["Data Science", "Web Development"],
+      image: pitWallImage,
+    },
+    {
+      name: "Dao TFT",
+      description:
+        "Decision engine for the game Teamfight Tactics (TFT) to help players with real-time strategy based on their current game state.",
+      github: "https://github.com/EddieH80/dao-tft",
+      demo: "https://dao-tft.vercel.app/",
+      skills: ["TypeScript", "React", "Next.js", "Optimization", "Data Pipeline", "CI/CD"],
+      tags: ["Web Development", "Data Science"],
+      image: daoTFTImage,
+    },
+    {
+      name: "Procedural Toon Horse Generator",
+      description:
+        "WebGL non-photorealistic renderer for horses, inspired by the ink paintings of Xu Beihong.",
+      github: "https://github.com/EddieH80/final-project",
+      demo: "https://eddieh80.github.io/final-project/",
+      skills: ["TypeScript", "WebGL", "Raymarching", "SDFs", "Non-Photorealistic Rendering"],
+      tags: ["Computer Graphics", "Web Development"],
+      image: toonHorseImage
+    },
     {
       name: "Clothing Product Data Analysis",
       description:
         "Pipeline integrating and analyzing clothing product data to compare materials and pricing across brands.",
-      link: "https://github.com/EddieH80/fabric-composition-clustering",
+      github: "https://github.com/EddieH80/fabric-composition-clustering",
       skills: ["Python", "scikit-learn", "pandas", "API Integration", "K-Means Clustering", "Random Forest"],
       tags: ["Data Science"],
       image: fabricClusteringImage,
@@ -61,52 +97,44 @@ export const siteConfig = {
       description:
         "Recreation of core procedural generation and player mechanics from the game Minecraft. " +
         "Completed in a team of three.",
-      link: "https://vimeo.com/489007178?share=copy&fl=cl&fe=ci#t=49.996",
+      demo: "https://vimeo.com/489007178?share=copy&fl=cl&fe=ci#t=49.996",
       skills: ["C++", "OpenGL", "Procedural Generation", "Noise Functions", "L-Systems"],
       tags: ["Computer Graphics"],
       image: miniMinecraftImage,
     },
     {
-      name: "Procedural Toon Horse Generator",
+      name: "LoL Account Integrity Checker",
       description:
-        "WebGL non-photorealistic renderer for horses, inspired by the ink paintings of Xu Beihong.",
-      link: "https://eddieh80.github.io/final-project/",
-      skills: ["TypeScript", "WebGL", "Raymarching", "SDFs", "Non-Photorealistic Rendering"],
-      tags: ["Computer Graphics"],
-      image: toonHorseImage
-    },
-    {
-      name: "Dao TFT",
-      description:
-        "Decision engine for the game Teamfight Tactics (TFT) to help players with real-time strategy based on their current game state.",
-      link: "https://dao-tft.vercel.app/",
-      skills: ["TypeScript", "React", "Next.js", "Optimization", "Data Pipeline", "CI/CD"],
-      tags: ["Web Development"],
-      image: daoTFTImage,
-    },
-    {
-      name: "YouTube Video Data Analysis",
-      description: "Analysis of a 2021 YouTube video dataset to determine what features made videos trend. " + 
-      "Completed in a team of two.",
-      link: "https://colab.research.google.com/drive/13VedlC1Lxt6D0H9HMBCcMIhrlP0AJqyY",
-      skills: ["Python", "PyTorch", "scikit-learn", "CNN", "PCA", "Regularized Regression"],
+        "Detection system that flags when someone else may be playing on a League of Legends account, based on in-game habits.",
+      github: "https://github.com/EddieH80/league-account-integrity",
+      demo: "https://league-account-integrity.streamlit.app/",
+      skills: ["Python", "LightGBM", "pandas", "Streamlit", "Change-Point Detection", "Feature Engineering"],
       tags: ["Data Science"],
-      image: youtubeAnalysisImage,
+      image: lolAccountIntegrityImage,
     },
     {
       name: "Monte Carlo Path Tracer",
       description:
         "C++ renderer built by extending a basic ray tracer, following Physically Based Rendering: From Theory to Implementation. Simulates global illumination with importance sampling, specular reflection, and depth of field.",
-      link: "https://github.com/EddieH80/pathtracer",
+      github: "https://github.com/EddieH80/pathtracer",
       skills: ["C++", "Path Tracing", "Linear Algebra", "Importance Sampling", "Monte Carlo Integration", "BVH"],
       tags: ["Computer Graphics"],
       image: pathTracerImage,
     },
     {
+      name: "YouTube Video Data Analysis",
+      description: "Analysis of a 2021 YouTube video dataset to determine what features made videos trend. " + 
+      "Completed in a team of two.",
+      demo: "https://colab.research.google.com/drive/13VedlC1Lxt6D0H9HMBCcMIhrlP0AJqyY",
+      skills: ["Python", "PyTorch", "scikit-learn", "CNN", "PCA", "Regularized Regression"],
+      tags: ["Data Science"],
+      image: youtubeAnalysisImage,
+    },
+    {
       name: "Procedural Tibetan Monastery Generator",
       description:
         "Houdini Digital Asset that uses L-systems and VEX scripting to generate stylistically consistent variations of Tibetan Buddhist-inspired architecture for games and films.",
-      link: "https://github.com/EddieH80/dmd_senior_project",
+      github: "https://github.com/EddieH80/dmd_senior_project",
       skills: ["Houdini", "VEX", "Procedural Generation", "L-Systems", "Point Clouds"],
       tags: ["Computer Graphics"],
       image: tibetanMonasteryImage,
@@ -115,7 +143,8 @@ export const siteConfig = {
       name: "TFT Rolldown Trainer",
       description:
         "Web-based practice tool environment for the game Teamfight Tactics (TFT) to help players exercise the rolldown mechanic.",
-      link: "https://eddieh80.github.io/tft-rolldown-app/",
+      github: "https://github.com/EddieH80/tft-rolldown-app",
+      demo: "https://eddieh80.github.io/tft-rolldown-app/",
       skills: ["JavaScript", "HTML/CSS", "Probability Simulation", "Product Requirements"],
       tags: ["Web Development"],
       image: rolldownTrainerImage,
