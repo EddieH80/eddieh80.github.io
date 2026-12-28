@@ -31,6 +31,52 @@ toggles.forEach((button) =>
   }),
 );
 
-window.addEventListener("resize", updateExpandToggles);
-document.fonts.ready.then(updateExpandToggles);
-updateExpandToggles();
+// Tag lists (data-tag-list) are cut to MAX_TAG_ROWS so collapsed cards stay the
+// same height; a data-tags-toggle button in the last row reveals the rest.
+// Without JavaScript every tag is visible.
+const MAX_TAG_ROWS = 2;
+const tagLists = [...document.querySelectorAll<HTMLElement>("[data-tag-list]")];
+
+const updateTagList = (list: HTMLElement) => {
+  const button = list.querySelector<HTMLButtonElement>("[data-tags-toggle]");
+  // Hidden cards can't be measured; they update when they are shown
+  if (!button || list.offsetParent === null) return;
+  const tags = [...list.querySelectorAll<HTMLElement>("[data-tag]")];
+  const overflows = () =>
+    new Set(
+      [...tags, button].filter((el) => !el.hidden).map((el) => el.offsetTop),
+    ).size > MAX_TAG_ROWS;
+
+  tags.forEach((tag) => (tag.hidden = false));
+  button.hidden = true;
+  if (!overflows()) return;
+
+  const expanded = list.dataset.expanded === "true";
+  button.hidden = false;
+  button.setAttribute("aria-expanded", String(expanded));
+  if (expanded) {
+    button.textContent = "Show less";
+    return;
+  }
+  for (let shown = tags.length - 1; shown > 0; shown--) {
+    tags[shown].hidden = true;
+    button.textContent = `+${tags.length - shown} more`;
+    if (!overflows()) break;
+  }
+};
+export const updateTagLists = () => tagLists.forEach(updateTagList);
+
+tagLists.forEach((list) =>
+  list.querySelector("[data-tags-toggle]")?.addEventListener("click", () => {
+    list.dataset.expanded = String(list.dataset.expanded !== "true");
+    updateTagList(list);
+  }),
+);
+
+const updateAll = () => {
+  updateExpandToggles();
+  updateTagLists();
+};
+window.addEventListener("resize", updateAll);
+document.fonts.ready.then(updateAll);
+updateAll();
