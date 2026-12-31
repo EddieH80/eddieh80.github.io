@@ -1,10 +1,9 @@
 // About
 import snowImage from "./assets/snow.jpg";
 import climbingImage from "./assets/climbing.jpg";
-import tahoeImage from "./assets/tahoe.jpg";
 import challengerImage from "./assets/challenger.png";
 import vegasMonorailImage from "./assets/vegas-monorail.jpg";
-import tftTournamentImage from "./assets/tft-tournament.jpg";
+import vegasOpenImage from "./assets/vegas-open.jpg";
 
 // Projects
 import pathTracerImage from "./assets/path-tracer.png";
@@ -31,7 +30,7 @@ import uPennImage from "./assets/upenn.png";
 export const siteConfig = {
   // Add more photos to src/assets, import them above, and list them here.
   // The left/right arrows appear when there is more than one.
-  profileImages: [vegasMonorailImage, climbingImage, tahoeImage, tftTournamentImage, snowImage, challengerImage],
+  profileImages: [vegasOpenImage, climbingImage, vegasMonorailImage, snowImage, challengerImage],
   name: "Eddie Huang",
   title: "Applied Data Science @ UChicago\nComputer Graphics @ UPenn\nQD Engineer @ InterSystems",
   description: "Portfolio website of Eddie Huang",
